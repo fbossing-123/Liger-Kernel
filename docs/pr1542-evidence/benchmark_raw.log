@@ -1,0 +1,309 @@
+[W1218 16:37:03.530275222 NPUCachingAllocator.cpp:193] Warning: The current CANN and Soc versions require processing for 32 padding size, with memory allocation. (function operator())
+**************************************
+     BENCHMARKING SPEED for GROUP_NORM
+**************************************
+********** Benchmark Data **********
+[
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "liger",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      1.897790014743805,
+      2.114219903945923,
+      2.167549967765808,
+      4.244070053100586
+    ],
+    "y_values_20": [
+      1.8944000244140626,
+      2.1083199977874756,
+      2.1670719623565673,
+      4.243379974365235
+    ],
+    "y_values_80": [
+      1.9011800050735475,
+      2.124928045272827,
+      2.168075942993164,
+      4.244760131835937
+    ],
+    "timestamp": "2026-12-18 16:37:11",
+    "kernel_operation_mode": "full",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "torch",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      0.8188700079917908,
+      1.5811799764633179,
+      3.1305599212646484,
+      6.187699794769287
+    ],
+    "y_values_20": [
+      0.8176480174064635,
+      1.579644012451172,
+      3.128447914123535,
+      6.187699794769287
+    ],
+    "y_values_80": [
+      0.8194559931755067,
+      1.5831399917602538,
+      3.1330319881439213,
+      6.187699794769287
+    ],
+    "timestamp": "2026-12-18 16:37:11",
+    "kernel_operation_mode": "full",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "liger",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      0.784280002117157,
+      0.7786200046539307,
+      0.7737799882888794,
+      0.8180299997329712
+    ],
+    "y_values_20": [
+      0.7713559985160827,
+      0.7717599868774414,
+      0.7667320013046264,
+      0.8023160219192506
+    ],
+    "y_values_80": [
+      0.7937080144882203,
+      0.7836559772491456,
+      0.783896017074585,
+      0.8231240272521972
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "forward",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "torch",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      0.15717999637126923,
+      0.30564001202583313,
+      0.5974400043487549,
+      1.1791399717330933
+    ],
+    "y_values_20": [
+      0.1568120002746582,
+      0.3051399946212769,
+      0.5964199900627136,
+      1.1789080142974853
+    ],
+    "y_values_80": [
+      0.15765199959278106,
+      0.30590400099754333,
+      0.5979320049285889,
+      1.1802040338516235
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "forward",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "liger",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      1.1631200313568115,
+      1.1665300130844116,
+      1.1570900082588196,
+      1.184689998626709
+    ],
+    "y_values_20": [
+      1.1381360054016114,
+      1.130996012687683,
+      1.1420680046081544,
+      1.1725639820098879
+    ],
+    "y_values_80": [
+      1.1694399833679199,
+      1.175168013572693,
+      1.1808839797973634,
+      1.2087239742279052
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "backward",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "torch",
+    "metric_name": "speed",
+    "metric_unit": "ms",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      0.2883000075817108,
+      0.43070000410079956,
+      0.8350600004196167,
+      1.6343200206756592
+    ],
+    "y_values_20": [
+      0.231360000371933,
+      0.42945998907089233,
+      0.8326439976692199,
+      1.6327879905700684
+    ],
+    "y_values_80": [
+      0.30115999579429625,
+      0.4320800006389618,
+      0.8378759980201721,
+      1.6383000373840333
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "backward",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  }
+]
+**************************************
+     BENCHMARKING MEMORY for GROUP_NORM
+**************************************
+********** Benchmark Data **********
+[
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "liger",
+    "metric_name": "memory",
+    "metric_unit": "MB",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      48.0537109375,
+      96.0693359375,
+      192.1005859375,
+      384.1630859375
+    ],
+    "y_values_20": [
+      48.0537109375,
+      96.0693359375,
+      192.1005859375,
+      384.1630859375
+    ],
+    "y_values_80": [
+      48.0537109375,
+      96.0693359375,
+      192.1005859375,
+      384.1630859375
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "full",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  },
+  {
+    "kernel_name": "group_norm",
+    "kernel_provider": "torch",
+    "metric_name": "memory",
+    "metric_unit": "MB",
+    "gpu_name": "Ascend910B4-1",
+    "x_name": "BT",
+    "x_label": "B*T",
+    "x_values": [
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "y_values_50": [
+      56.09326171875,
+      96.13232421875,
+      192.0693359375,
+      384.1005859375
+    ],
+    "y_values_20": [
+      56.09326171875,
+      96.13232421875,
+      192.0693359375,
+      384.1005859375
+    ],
+    "y_values_80": [
+      56.09326171875,
+      96.13232421875,
+      192.0693359375,
+      384.1005859375
+    ],
+    "timestamp": "2026-12-18 16:37:12",
+    "kernel_operation_mode": "full",
+    "extra_benchmark_config_str": "{\"hidden_size\": 4096, \"dtype\": \"torch.bfloat16\", \"channels_per_group\": 4, \"eps\": 1e-06, \"H\": 512, \"bsz\": 1, \"seq_len\": 8192}",
+    "liger_version": "0.8.5"
+  }
+]
